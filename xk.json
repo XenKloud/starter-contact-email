@@ -1,0 +1,1 @@
+{ "queues": { "emails": { "run": "jobs/send.js", "retries": 5 } } }
